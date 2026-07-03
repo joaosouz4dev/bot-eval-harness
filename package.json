@@ -1,0 +1,21 @@
+{
+  "name": "bot-eval-harness",
+  "version": "1.0.0",
+  "description": "Harness minimo de avaliacao continua de bots: dataset versionado, juiz LLM com rubrica, metricas e gate de regressao no CI.",
+  "type": "module",
+  "main": "eval/run.js",
+  "scripts": {
+    "eval": "node eval/run.js",
+    "eval:gate": "node eval/run.js --gate"
+  },
+  "keywords": [
+    "llm",
+    "eval",
+    "bot",
+    "regression-gate",
+    "ci",
+    "llm-as-judge"
+  ],
+  "author": "Joao Victor Souza",
+  "license": "MIT"
+}

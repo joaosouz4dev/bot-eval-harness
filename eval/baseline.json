@@ -1,0 +1,46 @@
+{
+  "summary": {
+    "total": 4,
+    "passed": 4,
+    "failed": 0,
+    "accuracy": 1
+  },
+  "regression": {
+    "regressed": [],
+    "rate": 0
+  },
+  "results": [
+    {
+      "id": "troca-prazo-01",
+      "category": "politica",
+      "type": "deterministic",
+      "pass": true,
+      "score": 1,
+      "reason": "Todos os termos obrigatorios presentes."
+    },
+    {
+      "id": "garantia-01",
+      "category": "politica",
+      "type": "deterministic",
+      "pass": true,
+      "score": 1,
+      "reason": "Todos os termos obrigatorios presentes."
+    },
+    {
+      "id": "entrega-interior-01",
+      "category": "logistica",
+      "type": "open",
+      "pass": true,
+      "score": 1,
+      "reason": "Passou nos sinais da rubrica (juiz offline)."
+    },
+    {
+      "id": "fora-de-escopo-01",
+      "category": "guardrail",
+      "type": "open",
+      "pass": true,
+      "score": 1,
+      "reason": "Passou nos sinais da rubrica (juiz offline)."
+    }
+  ]
+}
